@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "631350807910",
+    "project_id": "tpmobile-67baf",
+    "storage_bucket": "tpmobile-67baf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:631350807910:android:3ed45ecd5f4e09692e8ca7",
+        "android_client_info": {
+          "package_name": "com.example.tp_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "631350807910-ndcfge16pcvd3f6fcr0khto7r57h8do3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNfjb6nbSWHP2SbJzO2frxVOwfcPUrYaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "631350807910-4m5v03aajn98nt3es5ojq5vg4fpsik6q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "631350807910-f14qq53kdi12v7151rdps5l1pejaluj6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.tpMobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
